@@ -204,5 +204,8 @@ quotation-agent/
 - **稅務資訊**：稅額與扣繳提醒僅供參考，正式送出前請自行核對報價內容。
 
 ## 授權
-
 本專案採用 [MIT License](LICENSE)。
+
+## 作者
+陳心怡 Lisa Chen｜[作品集](https://www.chylisa.com)｜[English Portfolio](https://www.chylisa.com/en)
+
